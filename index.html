@@ -213,7 +213,7 @@
                             <span class="figure-label" data-lang-es>ANDES en producción</span>
                         </div>
                         <div class="figure">
-                            <span class="figure-number">4</span>
+                            <span class="figure-number">6</span>
                             <span class="figure-label" data-lang-en>Open-source AI tools</span>
                             <span class="figure-label" data-lang-es>Herramientas IA open source</span>
                         </div>
@@ -555,6 +555,101 @@
                         <div class="work-meta-row">
                             <span>Open source</span>
                             <span class="meta-dot-sep">·</span>
+                            <span>Developer tooling</span>
+                            <span class="meta-dot-sep">·</span>
+                            <span>2026</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="work-name">rigup</h3>
+                        <p class="work-subtitle">
+                            <span data-lang-en>One command to set up Claude Code with your team's skills, agents and commands — and keep every machine the same.</span>
+                            <span data-lang-es>Un comando para configurar Claude Code con las skills, agentes y comandos de tu equipo — y que todas las máquinas queden iguales.</span>
+                        </p>
+                        <dl class="work-adr">
+                            <div class="work-adr-row">
+                                <dt><span data-lang-en>Problem</span><span data-lang-es>Problema</span></dt>
+                                <dd data-lang-en>Teams collect skills in a repo, and then nobody runs the same setup: half the plugins never get installed, auto-update is off by default for third-party marketplaces, and a skill quietly needs a CLI tool or an MCP connector nobody mentioned. <strong>A shared repo is not a shared setup.</strong></dd>
+                                <dd data-lang-es>Los equipos juntan skills en un repo, y después nadie tiene la misma configuración: la mitad de los plugins nunca se instalan, el auto-update viene apagado para marketplaces de terceros, y una skill necesita en silencio una CLI o un conector MCP que nadie mencionó. <strong>Un repo compartido no es una configuración compartida.</strong></dd>
+                            </div>
+                            <div class="work-adr-row">
+                                <dt><span data-lang-en>Decision</span><span data-lang-es>Decisión</span></dt>
+                                <dd data-lang-en>Not another skill installer: rigup <strong>drives Claude Code's own plugin system</strong> (marketplaces, plugins, scopes, auto-update) from one declarative config. <code>setup</code> is idempotent and converges any laptop to the same state; local folders of <code>SKILL.md</code> files are wrapped as plugins with no marketplace boilerplate.</dd>
+                                <dd data-lang-es>No es otro instalador de skills: rigup <strong>maneja el propio sistema de plugins de Claude Code</strong> (marketplaces, plugins, scopes, auto-update) desde una config declarativa. <code>setup</code> es idempotente y lleva cualquier laptop al mismo estado; las carpetas locales con <code>SKILL.md</code> se empaquetan como plugins sin el boilerplate de un marketplace.</dd>
+                            </div>
+                            <div class="work-adr-row">
+                                <dt><span data-lang-en>Why it holds</span><span data-lang-es>Por qué funciona</span></dt>
+                                <dd data-lang-en><code>doctor</code> names what's missing on this machine and the exact command that fixes it, including tools, env vars and MCP connectors each plugin declares. <code>list</code> shows the tokens every plugin adds to every prompt, <code>prune</code> finds the ones you stopped using, and <code>changes</code> reads git history to tell you what moved. Zero dependencies.</dd>
+                                <dd data-lang-es><code>doctor</code> dice qué falta en esta máquina y el comando exacto que lo arregla, incluyendo las herramientas, variables de entorno y conectores MCP que declara cada plugin. <code>list</code> muestra los tokens que cada plugin suma a cada prompt, <code>prune</code> encuentra los que dejaste de usar y <code>changes</code> lee el historial de git para contarte qué cambió. Cero dependencias.</dd>
+                            </div>
+                        </dl>
+                        <div class="work-tags">
+                            <span class="work-tag">TypeScript</span>
+                            <span class="work-tag">CLI</span>
+                            <span class="work-tag">Node.js</span>
+                            <span class="work-tag">Claude Code plugins</span>
+                            <span class="work-tag">npm</span>
+                        </div>
+                        <div class="work-links">
+                            <a class="work-link" href="https://github.com/sychus/rigup" target="_blank" rel="noopener noreferrer">github.com/sychus/rigup <span aria-hidden="true">↗</span></a>
+                            <a class="work-link" href="https://www.npmjs.com/package/@sychusdev/rigup" target="_blank" rel="noopener noreferrer">npm · @sychusdev/rigup <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-item reveal">
+                    <div>
+                        <span class="work-number">05</span>
+                        <div class="work-meta-row">
+                            <span>Open source</span>
+                            <span class="meta-dot-sep">·</span>
+                            <span>Agent operations</span>
+                            <span class="meta-dot-sep">·</span>
+                            <span>2026</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="work-name">Hive</h3>
+                        <p class="work-subtitle">
+                            <span data-lang-en>A local command center for your Claude Code sessions — every session, every subagent, every decision waiting on you.</span>
+                            <span data-lang-es>Un centro de comando local para tus sesiones de Claude Code — cada sesión, cada subagente, cada decisión que te está esperando.</span>
+                        </p>
+                        <dl class="work-adr">
+                            <div class="work-adr-row">
+                                <dt><span data-lang-en>Problem</span><span data-lang-es>Problema</span></dt>
+                                <dd data-lang-en>Run several Claude Code sessions in parallel, each with its own subagents, and you lose track of which one is blocked on you. <strong>An agent waiting for an approval nobody sees is an agent doing nothing.</strong></dd>
+                                <dd data-lang-es>Corrés varias sesiones de Claude Code en paralelo, cada una con sus subagentes, y perdés de vista cuál está bloqueada esperándote. <strong>Un agente esperando una aprobación que nadie ve es un agente que no hace nada.</strong></dd>
+                            </div>
+                            <div class="work-adr-row">
+                                <dt><span data-lang-en>Decision</span><span data-lang-es>Decisión</span></dt>
+                                <dd data-lang-en>Never talk to Claude's API and never change how Claude Code runs: Hive <strong>reads what Claude Code already writes on disk</strong>, plus documented hooks and the status line. Sessions waiting on you jump to the top with the exact command, and you can approve or deny from the panel — whichever answer comes first, terminal or Hive, wins.</dd>
+                                <dd data-lang-es>Nunca hablar con la API de Claude ni cambiar cómo corre Claude Code: Hive <strong>lee lo que Claude Code ya escribe en disco</strong>, más los hooks documentados y la status line. Las sesiones que te esperan suben arriba con el comando exacto, y podés aprobar o rechazar desde el panel — gana la primera respuesta, sea en la terminal o en Hive.</dd>
+                            </div>
+                            <div class="work-adr-row">
+                                <dt><span data-lang-en>Security</span><span data-lang-es>Seguridad</span></dt>
+                                <dd data-lang-en>It can type into your terminals, so it's reachable only by you: bound to <code>127.0.0.1</code>, DNS-rebinding and cross-site requests rejected, a per-start token for approvals, and hooks that store metadata only — never prompts or tool output. If Hive is down, the normal prompt stays in charge.</dd>
+                                <dd data-lang-es>Puede escribir en tus terminales, así que solo vos podés llegar a él: escucha en <code>127.0.0.1</code>, rechaza DNS rebinding y requests cross-site, usa un token nuevo en cada arranque para las aprobaciones, y los hooks guardan solo metadata — nunca prompts ni la salida de las herramientas. Si Hive está caído, el prompt normal sigue al mando.</dd>
+                            </div>
+                        </dl>
+                        <div class="work-tags">
+                            <span class="work-tag">TypeScript</span>
+                            <span class="work-tag">React 19</span>
+                            <span class="work-tag">Hono</span>
+                            <span class="work-tag">Server-Sent Events</span>
+                            <span class="work-tag">Claude Code hooks</span>
+                        </div>
+                        <div class="work-links">
+                            <a class="work-link" href="https://github.com/sychus/hive" target="_blank" rel="noopener noreferrer">github.com/sychus/hive <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-item reveal">
+                    <div>
+                        <span class="work-number">06</span>
+                        <div class="work-meta-row">
+                            <span>Open source</span>
+                            <span class="meta-dot-sep">·</span>
                             <span>Code review</span>
                             <span class="meta-dot-sep">·</span>
                             <span>2025</span>
@@ -596,7 +691,7 @@
 
                 <article class="work-item reveal">
                     <div>
-                        <span class="work-number">05</span>
+                        <span class="work-number">07</span>
                         <div class="work-meta-row">
                             <span>Public sector</span>
                             <span class="meta-dot-sep">·</span>
@@ -645,7 +740,7 @@
 
                 <article class="work-item reveal">
                     <div>
-                        <span class="work-number">06</span>
+                        <span class="work-number">08</span>
                         <div class="work-meta-row">
                             <span>Public sector</span>
                             <span class="meta-dot-sep">·</span>
@@ -691,7 +786,7 @@
 
                 <article class="work-item reveal">
                     <div>
-                        <span class="work-number">07</span>
+                        <span class="work-number">09</span>
                         <div class="work-meta-row">
                             <span>Private sector</span>
                             <span class="meta-dot-sep">·</span>
