@@ -104,12 +104,12 @@
         if (!el) return;
 
         const phrases = [
-            'Staff Engineer · Software Architect',
+            'Software Architect · Full-Stack Tech Lead',
             'AI agents that are right, or silent',
             'Payments · Health · Enterprise SaaS',
             'TypeScript · Node.js · Angular · Python',
             'HL7 FHIR · Clean Architecture · MCP',
-            'Open to Staff+ roles · Full remote'
+            'Open to Architect and Full-Stack roles · Full remote'
         ];
 
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
