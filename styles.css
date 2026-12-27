@@ -725,3 +725,14 @@ a.cv-contact-val:hover { color: var(--accent); }
 
     .cv-xp-bullets li::before { background: #5B7A00 !important; }
 }
+
+/* Keep the printed PDF text in reading order and without page gaps */
+@media print {
+    .cv-xp-bullets { padding-left: 14px !important; }
+    .cv-xp-bullets li { position: static !important; display: list-item; list-style: disc; padding-left: 0 !important; }
+    .cv-xp-bullets li::before { content: none !important; }
+    .cv-section, .cv-xp, .cv-edu, .cv-project { break-inside: auto !important; page-break-inside: auto !important; }
+    .cv-xp, .cv-edu, .cv-header-grid { display: block !important; }
+    .cv-section { margin: 0 0 12pt !important; padding: 0 !important; }
+    .cv-xp, .cv-project { padding-top: 5pt !important; padding-bottom: 5pt !important; margin-bottom: 0 !important; }
+}

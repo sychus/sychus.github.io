@@ -1838,3 +1838,8 @@ html[lang="en"] [data-lang-es] { display: none !important; }
     .reco-featured { padding: var(--s-7) var(--s-5); }
     .reco-featured::after { font-size: 180px; right: 10px; top: -20px; }
 }
+
+/* Phones: smaller portrait so the name and pitch show first */
+@media (max-width: 560px) {
+    .hero .hero-portrait { max-width: 220px; justify-self: center; margin-inline: auto; }
+}
